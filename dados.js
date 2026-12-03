@@ -9,13 +9,13 @@ const PAINEL = {
       titulo: "Reunião de planejamento",
       texto: "Sábado, às 15h, na sala 5 com Ar e TV.",
       categoria: "Reunião",
-      validoAte: "2027-12-31"
+      validoAte: "2026-12-31"
     },
     {
       titulo: "Ensaio",
       texto: "Quarta-feira, às 19h30.",
       categoria: "Ensaio",
-      validoAte: "2027-12-31"
+      validoAte: "2026-12-31"
     },
     {
       titulo: "Aviso sem prazo",
