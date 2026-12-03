@@ -69,3 +69,23 @@ document.getElementById("subtitulo").textContent = PAINEL.subtitulo;
 document.getElementById("busca").oninput = mostrarAvisos;
 mostrarFiltros();
 mostrarAvisos();
+
+// Busca os avisos na planilha (pelo Apps Script).
+async function carregarDaPlanilha() {
+  const contagem = document.getElementById("contagem");
+  document.getElementById("lista").textContent = "";
+  contagem.textContent = "Carregando a planilha...";
+  try {
+    const resposta = await fetch(PAINEL.enderecoPlanilha);
+    const dados = await resposta.json();
+    PAINEL.avisos = dados.avisos;
+    mostrarFiltros();
+    mostrarAvisos();
+  } catch (erro) {
+    mostrarAvisos();
+    contagem.textContent += " · sem acesso à planilha (mostrando os exemplos)";
+  }
+}
+
+// Sem endereço em dados.js, o painel funciona como antes.
+if (PAINEL.enderecoPlanilha) carregarDaPlanilha();
