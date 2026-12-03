@@ -7,7 +7,7 @@ const PAINEL = {
   avisos: [
     {
       titulo: "Reunião de planejamento",
-      texto: "Sábado, às 15h, na sala 2.",
+      texto: "Sábado, às 15h, na sala 5 Com TV.",
       categoria: "Reunião",
       validoAte: "2027-12-31"
     },
