@@ -1,4 +1,4 @@
-// Este é o arquivo que você muda no dia a dia.
+Ar// Este é o arquivo que você muda no dia a dia.
 // Use só informações de exemplo: o repositório é público.
 
 const PAINEL = {
@@ -7,7 +7,7 @@ const PAINEL = {
   avisos: [
     {
       titulo: "Reunião de planejamento",
-      texto: "Sábado, às 15h, na sala 5 com TV.",
+      texto: "Sábado, às 15h, na sala 5 com TV e Ar.",
       categoria: "Reunião",
       validoAte: "2027-12-31"
     },
