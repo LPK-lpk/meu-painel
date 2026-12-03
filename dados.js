@@ -1,4 +1,4 @@
-Ar// Este é o arquivo que você muda no dia a dia.
+// Este é o arquivo que você muda no dia a dia.
 // Use só informações de exemplo: o repositório é público.
 
 const PAINEL = {
