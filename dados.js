@@ -4,6 +4,7 @@
 const PAINEL = {
   titulo: "Mural do Grupo",
   subtitulo: "Avisos e compromissos",
+  enderecoPlanilha: "https://script.google.com/macros/s/AKfycbyssk6b0W95I5rYTLkeRGwoFK-6KawvnJ4XjIPnTZ6W90fz8VirKdpSbTfVGqwbPU94/exec",
   avisos: [
     {
       titulo: "Reunião de planejamento",
